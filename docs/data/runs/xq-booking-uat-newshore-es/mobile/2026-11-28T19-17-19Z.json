@@ -1,0 +1,14 @@
+{
+  "url": "https://xq-booking-uat.newshore.es/",
+  "strategy": "mobile",
+  "fetchedAt": "2026-11-28T19:17:19Z",
+  "score": 50,
+  "metrics": {
+    "lcp": 8571.93968816056,
+    "cls": 0.03409233644999668,
+    "tbt": 600.0000000000009,
+    "fcp": 1567.8494405737972,
+    "si": 10068.95427805082
+  },
+  "lighthouseVersion": "13.6.0"
+}
