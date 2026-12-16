@@ -1,0 +1,14 @@
+{
+  "url": "https://xq-booking-int2.newshore.es/",
+  "strategy": "mobile",
+  "fetchedAt": "2026-12-16T12:58:29Z",
+  "score": 54,
+  "metrics": {
+    "lcp": 7263.441516307666,
+    "cls": 0.03409233644999668,
+    "tbt": 478.5,
+    "fcp": 1560.436580298645,
+    "si": 11821.63761872778
+  },
+  "lighthouseVersion": "13.8.0"
+}
