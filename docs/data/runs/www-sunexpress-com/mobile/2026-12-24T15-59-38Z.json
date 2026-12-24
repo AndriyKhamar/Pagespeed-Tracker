@@ -1,0 +1,14 @@
+{
+  "url": "https://www.sunexpress.com/",
+  "strategy": "mobile",
+  "fetchedAt": "2026-12-24T15:59:38Z",
+  "score": 67,
+  "metrics": {
+    "lcp": 6979.598254023828,
+    "cls": 0.02338597638665995,
+    "tbt": 205.5,
+    "fcp": 2203.509048769155,
+    "si": 5223.522209709417
+  },
+  "lighthouseVersion": "13.9.0"
+}
